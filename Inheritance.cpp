@@ -1,13 +1,11 @@
 #include <iostream>
 using namespace std;
 class Animal {
-//base class
 public:
     void eat() {
         cout<<"This animal eats food."<< endl;
     }
 };
-//Derived class
 class Dog : public Animal {
 public:
     void bark() {
@@ -24,4 +22,5 @@ int main() {
 Output:
 This animal eats food.
 The dog barks.
+
 */
